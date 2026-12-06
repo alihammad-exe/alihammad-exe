@@ -20,4 +20,4 @@ A **B.Sc. Computer Engineering** student at **UET Lahore** — a software develo
 **Contact**
 
 [![Email](https://img.shields.io/badge/Email-mirza.ali.hammad.9%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=E6EDF3&labelColor=21262D)](mailto:mirza.ali.hammad.9@gmail.com)
-[![Student Email](https://img.shields.io/badge/Student-2025CE45%40student.uet.edu.pk-161B22?style=flat-square&labelColor=21262D)](mailto:2025CE45@student.uet.edu.pk)
+[![Student-Email](https://img.shields.io/badge/Student-2025CE45%40student.uet.edu.pk-161B22?style=flat-square&labelColor=21262D)](mailto:2025CE45@student.uet.edu.pk)
