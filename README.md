@@ -1,15 +1,12 @@
 ### Ali Hammad · `alihammad-exe`
 
-> *Building intelligent systems, reading papers, and shipping code — while things keep getting crazy.*
+> *Designing systems, contributing, reading papers, and shipping code — while things keep getting crazy.*
 
-I'm a **B.Sc. Computer Engineering** student at **University of Engineering and Technology, Lahore** — a software developer, AI system designer, and open-source contributor currently focused on **AI, Machine Learning, and Deep Learning** with the goal of publishing original research.
+A **B.Sc. Computer Engineering** student at **UET Lahore** — a software developer, AI system designer, and open-source contributor currently focused on **AI, Machine Learning, and Deep Learning** with the goal of being known in open-source community and publishing original research (and also getting a job).
 
 ---
 
-**Currently**
-- Designing AI-driven systems and exploring ML & deep learning architectures
-- Researching toward peer-reviewed paper publication
-- Building software & contributing to open source
+
 
 **Stack**
 
