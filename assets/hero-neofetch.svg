@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="410" viewBox="0 0 860 410" role="img" aria-label="Ali Hammad neofetch terminal with animated round ASCII portrait">
+  <style>
+    .bg { fill: #0a0e0c; stroke: #1c2821; stroke-width: 1.2; }
+    .bar { fill: #0f1512; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-size: 13px; }
+    .mono-sm { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-size: 12.5px; }
+    .p-row {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: 11.2px;
+      xml:space: preserve;
+      white-space: pre;
+      animation: breathe 5.6s ease-in-out infinite;
+    }
+    .cursor { animation: blink 1.15s steps(2, start) infinite; }
+    .pulse-dot { animation: pulse 3.2s ease-in-out infinite; }
+    .ambient {
+      font-family: ui-monospace, monospace;
+      font-size: 12px;
+      fill: #23422e;
+      animation: drift 4.8s ease-in-out infinite;
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 0.78; }
+      50% { opacity: 1.0; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1.0; }
+    }
+    @keyframes drift {
+      0%, 100% { opacity: 0.25; transform: translateY(0px); }
+      50% { opacity: 0.85; transform: translateY(-4px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .p-row, .cursor, .pulse-dot, .ambient { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="858" height="408" rx="12" class="bg"/>
+  <path d="M 1 13 Q 1 1 13 1 L 847 1 Q 859 1 859 13 L 859 36 L 1 36 Z" class="bar"/>
+  <line x1="1" y1="36" x2="859" y2="36" stroke="#18221c" stroke-width="1"/>
+
+  <!-- Muted calm window controls -->
+  <circle cx="22" cy="18.5" r="5" fill="#2d3330"/>
+  <circle cx="40" cy="18.5" r="5" fill="#263d2e"/>
+  <circle cx="58" cy="18.5" r="5" fill="#2ea043" opacity="0.85"/>
+  <text x="430" y="22.5" text-anchor="middle" class="mono-sm" fill="#526058">alihammad-exe@github — zsh</text>
+
+  <!-- Prompt -->
+  <text x="28" y="54" class="mono">
+    <tspan fill="#3fb950">alihammad-exe@github</tspan><tspan fill="#526058">:~$</tspan>
+    <tspan fill="#c9d1d9"> neofetch --portrait=round</tspan>
+  </text>
+  <rect x="444" y="42" width="7.5" height="14" fill="#3fb950" class="cursor"/>
+
+  <!-- Subtle circular frame behind ASCII portrait -->
+  <circle cx="195" cy="222" r="148" fill="none" stroke="#16291d" stroke-width="1" stroke-dasharray="3 5"/>
+
+  <!-- Round ASCII Portrait -->
+  <g xml:space="preserve">
+        <text x="28" y="72.0" class="p-row" style="animation-delay:0.00s"><tspan fill="#0a0e0c">                                                </tspan></text>
+    <text x="28" y="85.0" class="p-row" style="animation-delay:0.14s"><tspan fill="#0a0e0c">                </tspan><tspan fill="#2ea043">****</tspan><tspan fill="#8b949e">**######</tspan><tspan fill="#2ea043">####</tspan><tspan fill="#0a0e0c">                </tspan></text>
+    <text x="28" y="98.0" class="p-row" style="animation-delay:0.28s"><tspan fill="#0a0e0c">            </tspan><tspan fill="#2ea043">**</tspan><tspan fill="#8b949e">******##############</tspan><tspan fill="#2ea043">##</tspan><tspan fill="#0a0e0c">            </tspan></text>
+    <text x="28" y="111.0" class="p-row" style="animation-delay:0.42s"><tspan fill="#0a0e0c">         </tspan><tspan fill="#2ea043">##</tspan><tspan fill="#8b949e">########################**</tspan><tspan fill="#2ea043">**</tspan><tspan fill="#0a0e0c">         </tspan></text>
+    <text x="28" y="124.0" class="p-row" style="animation-delay:0.56s"><tspan fill="#0a0e0c">       </tspan><tspan fill="#2ea043">##</tspan><tspan fill="#8b949e">##################*#*##</tspan><tspan fill="#52635a">*</tspan><tspan fill="#8b949e">#</tspan><tspan fill="#52635a">*****</tspan><tspan fill="#2ea043">**</tspan><tspan fill="#0a0e0c">       </tspan></text>
+    <text x="28" y="137.0" class="p-row" style="animation-delay:0.70s"><tspan fill="#0a0e0c">      </tspan><tspan fill="#2ea043">#</tspan><tspan fill="#8b949e">###</tspan><tspan fill="#52635a">*</tspan><tspan fill="#8b949e">#*#*#*######***##</tspan><tspan fill="#52635a">************</tspan><tspan fill="#8b949e">%</tspan><tspan fill="#2ea043">%</tspan><tspan fill="#0a0e0c">      </tspan></text>
+    <text x="28" y="150.0" class="p-row" style="animation-delay:0.84s"><tspan fill="#0a0e0c">    </tspan><tspan fill="#2ea043">#*</tspan><tspan fill="#52635a">*</tspan><tspan fill="#8b949e">#</tspan><tspan fill="#52635a">*</tspan><tspan fill="#8b949e">***</tspan><tspan fill="#52635a">**</tspan><tspan fill="#8b949e">#</tspan><tspan fill="#52635a">**</tspan><tspan fill="#8b949e">##</tspan><tspan fill="#52635a">*</tspan><tspan fill="#8b949e">#****</tspan><tspan fill="#52635a">*******</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#52635a">+</tspan><tspan fill="#2ea043">==</tspan><tspan fill="#52635a">=</tspan><tspan fill="#2ea043">=-::</tspan><tspan fill="#19532c">:</tspan><tspan fill="#2ea043">==</tspan><tspan fill="#0a0e0c">    </tspan></text>
+    <text x="28" y="163.0" class="p-row" style="animation-delay:0.98s"><tspan fill="#0a0e0c">   </tspan><tspan fill="#2ea043">**</tspan><tspan fill="#52635a">************************</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#2ea043">=-::</tspan><tspan fill="#19532c">:::......</tspan><tspan fill="#2ea043">==</tspan><tspan fill="#0a0e0c">   </tspan></text>
+    <text x="28" y="176.0" class="p-row" style="animation-delay:1.12s"><tspan fill="#0a0e0c">   </tspan><tspan fill="#2ea043">*</tspan><tspan fill="#52635a">***</tspan><tspan fill="#8b949e">%@@@@%%@%%##</tspan><tspan fill="#52635a">**</tspan><tspan fill="#8b949e">###%@%</tspan><tspan fill="#2ea043">=-:</tspan><tspan fill="#19532c">::.....</tspan><tspan fill="#12261a">......</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#2ea043">=</tspan><tspan fill="#0a0e0c">   </tspan></text>
+    <text x="28" y="189.0" class="p-row" style="animation-delay:1.26s"><tspan fill="#0a0e0c">  </tspan><tspan fill="#2ea043">*</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#52635a">+</tspan><tspan fill="#2ea043">---:=-:--</tspan><tspan fill="#52635a">==</tspan><tspan fill="#2ea043">----:-:-:=</tspan><tspan fill="#52635a">++++</tspan><tspan fill="#19532c">.....</tspan><tspan fill="#12261a">.</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#12261a">..</tspan><tspan fill="#0a0e0c">   </tspan><tspan fill="#12261a">.</tspan><tspan fill="#0a0e0c">  </tspan><tspan fill="#2ea043">=</tspan><tspan fill="#0a0e0c">  </tspan></text>
+    <text x="28" y="202.0" class="p-row" style="animation-delay:1.40s"><tspan fill="#0a0e0c">  </tspan><tspan fill="#2ea043">=-:</tspan><tspan fill="#19532c">::</tspan><tspan fill="#2ea043">:</tspan><tspan fill="#19532c">.....:........:...</tspan><tspan fill="#2ea043">:---=</tspan><tspan fill="#52635a">+</tspan><tspan fill="#19532c">...</tspan><tspan fill="#12261a">.</tspan><tspan fill="#0a0e0c">      </tspan><tspan fill="#12261a">.</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#12261a">.</tspan><tspan fill="#2ea043">=</tspan><tspan fill="#0a0e0c">  </tspan></text>
+    <text x="28" y="215.0" class="p-row" style="animation-delay:1.54s"><tspan fill="#0a0e0c"> </tspan><tspan fill="#2ea043">==</tspan><tspan fill="#19532c">:....</tspan><tspan fill="#12261a">....</tspan><tspan fill="#19532c">.</tspan><tspan fill="#12261a">........</tspan><tspan fill="#19532c">.</tspan><tspan fill="#12261a">.</tspan><tspan fill="#19532c">...</tspan><tspan fill="#2ea043">:</tspan><tspan fill="#19532c">.</tspan><tspan fill="#2ea043">---</tspan><tspan fill="#52635a">=*</tspan><tspan fill="#19532c">..</tspan><tspan fill="#12261a">..</tspan><tspan fill="#0a0e0c">      </tspan><tspan fill="#12261a">.</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#2ea043">==</tspan><tspan fill="#0a0e0c"> </tspan></text>
+    <text x="28" y="228.0" class="p-row" style="animation-delay:1.68s"><tspan fill="#0a0e0c"> </tspan><tspan fill="#2ea043">==</tspan><tspan fill="#19532c">..</tspan><tspan fill="#12261a">.</tspan><tspan fill="#0a0e0c">    </tspan><tspan fill="#12261a">...</tspan><tspan fill="#0a0e0c">        </tspan><tspan fill="#12261a">..</tspan><tspan fill="#19532c">...</tspan><tspan fill="#2ea043">:</tspan><tspan fill="#19532c">:</tspan><tspan fill="#2ea043">-</tspan><tspan fill="#8b949e">#</tspan><tspan fill="#52635a">+*</tspan><tspan fill="#2ea043">-</tspan><tspan fill="#19532c">..</tspan><tspan fill="#12261a">.......</tspan><tspan fill="#0a0e0c">  </tspan><tspan fill="#12261a">.</tspan><tspan fill="#2ea043">==</tspan><tspan fill="#0a0e0c"> </tspan></text>
+    <text x="28" y="241.0" class="p-row" style="animation-delay:1.82s"><tspan fill="#0a0e0c">  </tspan><tspan fill="#2ea043">=</tspan><tspan fill="#12261a">..</tspan><tspan fill="#0a0e0c">   </tspan><tspan fill="#12261a">...</tspan><tspan fill="#0a0e0c">           </tspan><tspan fill="#19532c">.</tspan><tspan fill="#2ea043">-::-</tspan><tspan fill="#52635a">=+</tspan><tspan fill="#2ea043">---</tspan><tspan fill="#19532c">:..</tspan><tspan fill="#12261a">.....</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#12261a">...</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#2ea043">=</tspan><tspan fill="#0a0e0c">  </tspan></text>
+    <text x="28" y="254.0" class="p-row" style="animation-delay:1.96s"><tspan fill="#0a0e0c">  </tspan><tspan fill="#2ea043">=</tspan><tspan fill="#12261a">.</tspan><tspan fill="#0a0e0c">  </tspan><tspan fill="#12261a">....</tspan><tspan fill="#0a0e0c">        </tspan><tspan fill="#12261a">...</tspan><tspan fill="#19532c">.</tspan><tspan fill="#2ea043">::</tspan><tspan fill="#19532c">..</tspan><tspan fill="#2ea043">=</tspan><tspan fill="#52635a">++*</tspan><tspan fill="#8b949e">#</tspan><tspan fill="#2ea043">-</tspan><tspan fill="#19532c">...</tspan><tspan fill="#12261a">...</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#12261a">.</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#12261a">.</tspan><tspan fill="#0a0e0c">   </tspan><tspan fill="#2ea043">=</tspan><tspan fill="#0a0e0c">  </tspan></text>
+    <text x="28" y="267.0" class="p-row" style="animation-delay:2.10s"><tspan fill="#0a0e0c">   </tspan><tspan fill="#2ea043">=</tspan><tspan fill="#0a0e0c">   </tspan><tspan fill="#12261a">.</tspan><tspan fill="#0a0e0c">       </tspan><tspan fill="#12261a">.</tspan><tspan fill="#19532c">.</tspan><tspan fill="#12261a">..</tspan><tspan fill="#0a0e0c">  </tspan><tspan fill="#19532c">.:.</tspan><tspan fill="#12261a">...</tspan><tspan fill="#19532c">.</tspan><tspan fill="#2ea043">:-</tspan><tspan fill="#19532c">..</tspan><tspan fill="#12261a">...</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#12261a">..</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#12261a">.....</tspan><tspan fill="#2ea043">=</tspan><tspan fill="#0a0e0c">   </tspan></text>
+    <text x="28" y="280.0" class="p-row" style="animation-delay:2.24s"><tspan fill="#0a0e0c">   </tspan><tspan fill="#2ea043">==</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#12261a">...</tspan><tspan fill="#0a0e0c">  </tspan><tspan fill="#12261a">......</tspan><tspan fill="#0a0e0c">   </tspan><tspan fill="#12261a">.</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#12261a">.</tspan><tspan fill="#19532c">..</tspan><tspan fill="#12261a">....</tspan><tspan fill="#19532c">.</tspan><tspan fill="#12261a">......</tspan><tspan fill="#0a0e0c">     </tspan><tspan fill="#12261a">..</tspan><tspan fill="#2ea043">==</tspan><tspan fill="#0a0e0c">   </tspan></text>
+    <text x="28" y="293.0" class="p-row" style="animation-delay:2.38s"><tspan fill="#0a0e0c">    </tspan><tspan fill="#2ea043">==</tspan><tspan fill="#0a0e0c">     </tspan><tspan fill="#12261a">.</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#12261a">...........</tspan><tspan fill="#19532c">::</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#12261a">...</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#12261a">...</tspan><tspan fill="#0a0e0c">    </tspan><tspan fill="#12261a">..</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#12261a">.</tspan><tspan fill="#2ea043">==</tspan><tspan fill="#0a0e0c">    </tspan></text>
+    <text x="28" y="306.0" class="p-row" style="animation-delay:2.52s"><tspan fill="#0a0e0c">      </tspan><tspan fill="#2ea043">=</tspan><tspan fill="#0a0e0c">    </tspan><tspan fill="#12261a">.</tspan><tspan fill="#19532c">..</tspan><tspan fill="#12261a">.</tspan><tspan fill="#19532c">:::::</tspan><tspan fill="#12261a">.</tspan><tspan fill="#19532c">.</tspan><tspan fill="#12261a">............</tspan><tspan fill="#0a0e0c">       </tspan><tspan fill="#2ea043">=</tspan><tspan fill="#0a0e0c">      </tspan></text>
+    <text x="28" y="319.0" class="p-row" style="animation-delay:2.66s"><tspan fill="#0a0e0c">       </tspan><tspan fill="#2ea043">==</tspan><tspan fill="#12261a">...</tspan><tspan fill="#19532c">.</tspan><tspan fill="#12261a">..</tspan><tspan fill="#19532c">::</tspan><tspan fill="#12261a">.</tspan><tspan fill="#19532c">::...</tspan><tspan fill="#12261a">....</tspan><tspan fill="#0a0e0c">  </tspan><tspan fill="#12261a">......</tspan><tspan fill="#0a0e0c">  </tspan><tspan fill="#12261a">.</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#2ea043">==</tspan><tspan fill="#0a0e0c">       </tspan></text>
+    <text x="28" y="332.0" class="p-row" style="animation-delay:2.80s"><tspan fill="#0a0e0c">         </tspan><tspan fill="#2ea043">==</tspan><tspan fill="#12261a">.</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#19532c">.</tspan><tspan fill="#12261a">.</tspan><tspan fill="#19532c">..</tspan><tspan fill="#12261a">.</tspan><tspan fill="#19532c">:...</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#12261a">.</tspan><tspan fill="#19532c">.</tspan><tspan fill="#12261a">..</tspan><tspan fill="#0a0e0c">  </tspan><tspan fill="#12261a">......</tspan><tspan fill="#19532c">:</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#2ea043">==</tspan><tspan fill="#0a0e0c">         </tspan></text>
+    <text x="28" y="345.0" class="p-row" style="animation-delay:2.94s"><tspan fill="#0a0e0c">            </tspan><tspan fill="#2ea043">==</tspan><tspan fill="#19532c">.</tspan><tspan fill="#12261a">..</tspan><tspan fill="#19532c">.:</tspan><tspan fill="#12261a">.</tspan><tspan fill="#19532c">..</tspan><tspan fill="#12261a">..</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#12261a">..</tspan><tspan fill="#0a0e0c">  </tspan><tspan fill="#12261a">..</tspan><tspan fill="#19532c">.</tspan><tspan fill="#12261a">.</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#2ea043">==</tspan><tspan fill="#0a0e0c">            </tspan></text>
+    <text x="28" y="358.0" class="p-row" style="animation-delay:3.08s"><tspan fill="#0a0e0c">                </tspan><tspan fill="#2ea043">====</tspan><tspan fill="#19532c">..</tspan><tspan fill="#12261a">.</tspan><tspan fill="#0a0e0c"> </tspan><tspan fill="#12261a">.</tspan><tspan fill="#2ea043">:</tspan><tspan fill="#19532c">.</tspan><tspan fill="#12261a">.</tspan><tspan fill="#2ea043">====</tspan><tspan fill="#0a0e0c">                </tspan></text>
+    <text x="28" y="371.0" class="p-row" style="animation-delay:3.22s"><tspan fill="#0a0e0c">                                                </tspan></text>
+  </g>
+
+  <!-- Right Column: Neofetch System Info -->
+  <text x="415" y="78" class="mono" font-weight="600">
+    <tspan fill="#3fb950">alihammad-exe</tspan><tspan fill="#6e7681">@</tspan><tspan fill="#8b949e">github</tspan>
+  </text>
+  <line x1="415" y1="88" x2="820" y2="88" stroke="#1c2821" stroke-width="1"/>
+
+    <text x="415" y="112" class="mono-sm"><tspan fill="#3fb950">· </tspan><tspan fill="#7ee787">Name</tspan><tspan fill="#303c35"> .......... </tspan><tspan fill="#c9d1d9">Ali Hammad</tspan></text>
+  <text x="415" y="136" class="mono-sm"><tspan fill="#3fb950">· </tspan><tspan fill="#7ee787">Host</tspan><tspan fill="#303c35"> .......... </tspan><tspan fill="#c9d1d9">Pakistan</tspan></text>
+  <text x="415" y="160" class="mono-sm"><tspan fill="#3fb950">· </tspan><tspan fill="#7ee787">Focus</tspan><tspan fill="#303c35"> ......... </tspan><tspan fill="#c9d1d9">AI / ML  ·  Systems  ·  CLI Tools</tspan></text>
+  <text x="415" y="184" class="mono-sm"><tspan fill="#3fb950">· </tspan><tspan fill="#7ee787">Stack</tspan><tspan fill="#303c35"> ......... </tspan><tspan fill="#c9d1d9">Python  ·  C/C++  ·  Java  ·  Kotlin  ·  C#</tspan></text>
+  <text x="415" y="208" class="mono-sm"><tspan fill="#3fb950">· </tspan><tspan fill="#7ee787">Bio</tspan><tspan fill="#303c35"> ........... </tspan><tspan fill="#c9d1d9">veni, vidi, vici...</tspan></text>
+
+  <!-- Status & Philosophy -->
+  <text x="415" y="248" class="mono-sm" fill="#526058">── philosophy ─────────────────────────────────────</text>
+  <text x="415" y="272" class="mono-sm" fill="#8b949e">Quiet systems, clean math, and terminal craft.</text>
+  <text x="415" y="292" class="mono-sm" fill="#8b949e">Building from scratch to understand every layer.</text>
+
+  <text x="415" y="330" class="mono-sm">
+    <tspan fill="#3fb950" class="pulse-dot">● </tspan>
+    <tspan fill="#7ee787">status</tspan>
+    <tspan fill="#526058"> : </tspan>
+    <tspan fill="#c9d1d9">crafting &amp; open to collaborate</tspan>
+  </text>
+
+  <!-- Calm black/grey/green palette blocks -->
+  <g transform="translate(415, 352)">
+    <rect x="0" y="0" width="22" height="12" rx="2" fill="#0d1117" stroke="#243029"/>
+    <rect x="26" y="0" width="22" height="12" rx="2" fill="#21262d"/>
+    <rect x="52" y="0" width="22" height="12" rx="2" fill="#484f58"/>
+    <rect x="78" y="0" width="22" height="12" rx="2" fill="#8b949e"/>
+    <rect x="104" y="0" width="22" height="12" rx="2" fill="#0e4429"/>
+    <rect x="130" y="0" width="22" height="12" rx="2" fill="#006d32"/>
+    <rect x="156" y="0" width="22" height="12" rx="2" fill="#26a641"/>
+    <rect x="182" y="0" width="22" height="12" rx="2" fill="#39d353"/>
+  </g>
+
+  <text x="790" y="56" class="ambient" style="animation-delay:0.0s">·</text>
+  <text x="812" y="74" class="ambient" style="animation-delay:1.1s">:</text>
+  <text x="830" y="62" class="ambient" style="animation-delay:2.3s">∘</text>
+  <text x="798" y="340" class="ambient" style="animation-delay:0.6s">:</text>
+  <text x="822" y="358" class="ambient" style="animation-delay:1.8s">·</text>
+  <text x="775" y="372" class="ambient" style="animation-delay:2.9s">.</text>
+  <text x="36" y="382" class="ambient" style="animation-delay:0.4s">·</text>
+  <text x="54" y="388" class="ambient" style="animation-delay:1.7s">:</text>
+</svg>
